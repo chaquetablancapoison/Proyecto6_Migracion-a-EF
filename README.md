@@ -111,6 +111,6 @@ El menú principal tiene tres secciones: **Vehículos**, **Clientes** y **Alquil
 
 ## Autor
 
-- Nombre: _tu nombre completo_
-- Matrícula: _tu matrícula_
+- Nombre: Daniel Stephano Garrido Pache
+- Matrícula: LR-2025-03708
 - Asignatura: Lenguaje de Programación II
